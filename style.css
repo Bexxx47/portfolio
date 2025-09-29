@@ -1,0 +1,12 @@
+body{
+    background-color: aliceblue;
+    color: darkgrey;
+    font-family: Arial, sans-serif;
+    font-size: 1.1em;
+    padding: 20px;
+}
+h1{
+    color: darkred;
+    font-size: 3em;
+    text-align: center;
+}
