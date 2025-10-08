@@ -1,6 +1,6 @@
 body{
     background-color: aliceblue;
-    color: darkgrey;
+    color:  black;
     font-family: Arial, sans-serif;
     font-size: 1.1em;
     padding: 20px;
@@ -9,4 +9,39 @@ h1{
     color: darkred;
     font-size: 3em;
     text-align: center;
+}
+section{
+    padding: 40px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    border: 1px solid lightgreen;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+#About{
+    background-color: green;
+}
+#Skills{
+    background-color: green;
+}
+    #Contact{
+        background-color: green;
+        text-align: center;
+    }
+h2{
+    margin-bottom: 20px;
+    color: #444444;
+}
+#navbar a {
+color: green;
+text-decoration: none;
+padding: 10px 15px;display: inline-block;
+margin: 0 5px;
+transition:background-color 0.3s;
+font-weight: bold;
+}
+#navbar a:hover {
+background-color: #555;
+border-radius: 4px;
 }
